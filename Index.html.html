@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jasper Adrianne Velasquez | Personal Website</title>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: white;
+}
+
+/* NAVIGATION */
+nav {
+    background: rgba(0,0,0,0.7);
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* SECTIONS */
+section {
+    display: none; /* hide all by default */
+    padding: 60px 8%;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* ACTIVE SECTION */
+section.active {
+    display: block;
+}
+
+/* HEADERS */
+h1, h2 {
+    color: #ffd700;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* CARDS */
+.card {
+    background: rgba(0,0,0,0.6); /* semi-transparent so background shows */
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* PROFILE IMAGE */
+.profile img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #ffd700;
+    margin-bottom: 15px;
+}
+
+/* GRID FOR FAMILY, HOUSE, COUSINS */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.grid img, .grid iframe, .grid video {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #ffd700;
+}
+
+/* ROLE TEXT */
+.role {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ffd700;
+    margin-top: 5px;
+}
+
+/* VIDEO SECTION */
+.video-box {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+/* FOOTER */
+footer {
+    background: rgba(0,0,0,0.7);
+    padding: 20px;
+    text-align: center;
+}
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+<a onclick="showSection('about')">About Me</a>
+<a onclick="showSection('family')">Family</a>
+<a onclick="showSection('house')">House</a>
+<a onclick="showSection('girlfriend')">Girlfriend</a>
+<a onclick="showSection('pets')">Pets</a>
+</nav>
+
+<!-- ABOUT ME -->
+<section id="about" class="active" style="background-image:url('pilot.jpg');">
+<div class="card profile">
+<img src="1.jpg" alt="My Photo">
+<h1>Jasper Adrianne N. Velasquez</h1>
+<p>Grade 12 Student | 18 Years Old</p>
+<p><b>Future Pilot ✈️</b></p>
+<p><i>"Fly high, dream big, stay grounded."</i></p>
+<h2>About Me</h2>
+<p>I am <b>Jasper Adrianne N. Velasquez</b> from <b>Palili, Padada, Davao del Sur</b>. My goal is to finish my studies, become successful, and fulfill my dream of becoming a professional <b>pilot</b>.</p>
+<h2>My Hobbies</h2>
+<ul style="list-style:circle;margin-left:20px;">
+<li>Flying simulations & learning about airplanes ✈️</li>
+<li>Watching aviation documentaries</li>
+<li>Reading books about pilots & travel</li>
+<li>Listening to music and relaxing</li>
+</ul>
+</div>
+</section>
+
+<!-- FAMILY -->
+<section id="family" style="background-image:url('OIP.jpg');">
+<h2>My Family</h2>
+<div class="grid">
+<div class="card">
+<img src="2jasene.jpg" alt="Mama Photo">
+<h3>Jasene N. Velasquez</h3>
+<p class="role">Teacher</p>
+</div>
+<div class="card">
+<img src="3.jpg" alt="Papa Photo">
+<h3>Arnold D. Velasquez Sr.</h3>
+<p class="role">Colonel / Soldier</p>
+</div>
+<div class="card">
+<img src="3arnolld jr.jpg" alt="Kuya Photo">
+<h3>Arnold N. Velasquez Jr.</h3>
+<p class="role">Student</p>
+</div>
+<div class="card">
+<img src="bemay.jpg" alt="My Photo">
+<h3>Jasper Adrianne N. Velasquez</h3>
+<p class="role">Student | Future Pilot ✈️</p>
+</div>
+</div>
+</section>
+
+<!-- HOUSE -->
+<section id="house" style="background-image:url('H.jpg');">
+<h2>Our House</h2>
+<div class="card">
+<p>This is our house in <b>Palili, Padada, Davao del Sur</b>.</p>
+<div class="grid">
+<img src="4house.jpg" alt="House Photo">
+<img src="b.jpg" alt="Google Maps Screenshot">
+<iframe src="https://www.google.com/maps?q=Palili,Padada,Davao%20del%20Sur&output=embed"></iframe>
+</div>
+</div>
+</section>
+
+<!-- GIRLFRIEND -->
+<section id="girlfriend" style="background-image:url('v.jpg');">
+<h2>My Girlfriend</h2>
+<div class="card">
+<img src="m.jpg" alt="Kristel Arances" style="width:230px;height:230px;border-radius:20px;border:4px solid #ffd700;margin-bottom:15px;">
+<h3>Kristel Arances</h3>
+<p>My Girlfriend</p>
+<p><i>"Someone who supports my dreams."</i></p>
+<h3>Our Videos</h3>
+<div class="video-box">
+<video controls>
+<source src="z.mp4" type="video/mp4">
+</video>
+<video controls>
+<source src="K.mp4" type="video/mp4">
+</video>
+</div>
+</div>
+</section>
+
+<!-- PETS -->
+<section id="pets" style="background-image:url('cat.jpg');">
+<h2>My Pets</h2>
+<div class="grid">
+<div class="card">
+<img src="cat.jpg" alt="Pet Photo">
+<img src="ino.jpg" alt="Pet Photo">
+<img src="negro.jpg" alt="Pet Photo">
+<img src="wi.jpg" alt="Pet Photo">
+
+<h3>My Pet</h3>
+<p class="role">Part of our family ❤️</p>
+</div>
+</div>
+</section>
+<!-- PETS -->
+<section id="pets" style="background-image:url('pets-bg.jpg');">
+<h2>My Pets</h2>
+<div class="grid">
+  <div class="card">
+    <img src="pet1.jpg" alt="Pet 1" style="height:400px; width:50; margin:0 auto;">
+    <h3>Pet 1</h3>
+    <p class="role">Part of our family ❤️</p>
+  </div>
+  <div class="card">
+    <img src="pet2.jpg" alt="Pet 2" style="height:400px; width:auto; margin:0 auto;">
+    <h3>Pet 2</h3>
+    <p class="role">Part of our family ❤️</p>
+  </div>
+  <div class="card">
+    <img src="pet3.jpg" alt="Pet 3" style="height:400px; width:auto; margin:0 auto;">
+    <h3>Pet 3</h3>
+    <p class="role">Part of our family ❤️</p>
+  </div>
+  <div class="card">
+    <img src="pet4.jpg" alt="Pet 4" style="height:400px; width:auto; margin:0 auto;">
+    <h3>Pet 4</h3>
+    <p class="role">Part of our family ❤️</p>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Jasper Adrianne Velasquez
+</footer>
+
+<script>
+// SHOW ONLY THE CLICKED SECTION
+function showSection(id) {
+    const sections = document.querySelectorAll('section');
+    sections.forEach(sec => sec.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
